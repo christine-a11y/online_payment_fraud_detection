@@ -1,5 +1,4 @@
 # Fraud Detection Machine Learning Pipeline
-
 ## Overview
 
 This repository contains an end-to-end Machine Learning pipeline designed to detect fraudulent financial transactions. Fraud detection presents a classic **imbalanced classification challenge**, where legitimate transactions overwhelmingly outnumber fraudulent ones (~99.9% vs. ~0.1%).
